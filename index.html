@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Margret Ava Louise</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+<style>
+:root{--red:#ef233c;--ink:#404040}
+body{font-family:Montserrat,sans-serif;color:#757575}
+h1,h2,h3,strong{color:var(--ink);font-weight:700}
+section{padding:5rem 0;scroll-margin-top:65px}
+.navbar{padding:1rem 0;transition:.3s}
+.navbar-brand{font-size:2.8rem;font-weight:700;letter-spacing:2px;color:#fff!important;padding:0}
+.nav-link{color:#fff;font-weight:500;margin-left:.3rem}
+.nav-link.active{color:#111!important}
+.navbar.solid,.navbar:has(.show){background:#fff;box-shadow:0 2px 6px #0004;padding:.4rem 0}
+.solid .navbar-brand,.solid .nav-link.active,.navbar:has(.show) .navbar-brand{color:var(--red)!important}
+.solid .nav-link,.navbar:has(.show) .nav-link{color:var(--ink)}
+.solid .navbar-toggler,.navbar:has(.show) .navbar-toggler{background:var(--red)}
+#home{background:#b7b6b6;color:#fff;padding:9rem 0 0;margin-top:-95px;padding-top:12rem}
+#home h1{color:#fff;font-size:clamp(2.6rem,5vw,3.8rem);letter-spacing:3px}
+#home .typed{font-size:2.2rem;font-weight:700;min-height:3.3rem}
+.btn-main,.btn-hero{border-radius:0;font-weight:600}
+.btn-hero{background:#fff;color:var(--red);padding:.8rem 1.7rem;letter-spacing:1px}
+.btn-hero:hover{background:var(--red);color:#fff}
+.btn-hero i{color:green}
+.btn-main{background:var(--red);color:#fff}
+/* .ph{background:#cfcfcf;min-height:240px;display:flex;align-items:center;justify-content:center;color:#444} */
+.label{text-transform:uppercase;letter-spacing:1px;font-weight:600;font-size:.95rem}
+.label:before{content:"";display:inline-block;width:35px;height:3px;background:var(--red);vertical-align:middle;margin-right:12px;box-shadow:6px 0 0 -0px transparent}
+h2{font-size:2.8rem}
+.icon{width:140px;height:150px;border:1px solid var(--red);color:var(--red);font-size:3.4rem;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+h3{font-size:1.25rem}
+.line {
+  position: relative;
+}
+
+.line:before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--red);
+}
+
+.item {
+  width: 50%;
+  padding: 0 2.2rem 2rem 0;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.item:nth-child(even) {
+  margin-left: 50%;
+  padding: 0 0 2rem 2.2rem;
+}
+
+.item .card-t {
+  box-shadow: 0 0 45px #0000000f;
+  padding: 1.8rem;
+  border-right: 5px solid #ddd;
+  background: #fff;
+}
+
+.item:nth-child(even) .card-t {
+  border-right: 0;
+  border-left: 5px solid #ddd;
+}
+
+/* Timeline dots */
+.item:after {
+  content: "";
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  border: 2px solid var(--red);
+  border-radius: 50%;
+  background: #fff;
+  top: 48px;
+  right: -8px;
+  z-index: 2;
+}
+
+.item:nth-child(even):after {
+  right: auto;
+  left: -8px;
+}
+
+/* Date positioning */
+.item .date {
+  position: absolute;
+  top: 42px;
+  left: calc(100% + 20px);
+  width: 190px;
+  color: var(--red);
+  font-weight: 600;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+.item:nth-child(even) .date {
+  left: auto;
+  right: calc(100% + 20px);
+  text-align: right;
+}
+
+.date{color:var(--red);font-weight:600;letter-spacing:1px}
+/* Mobile responsive */
+@media (max-width: 767px) {
+  .line:before {
+    left: 8px;
+  }
+
+  .item,
+  .item:nth-child(even) {
+    width: 100%;
+    margin: 0;
+    padding: 0 0 2rem 2rem;
+  }
+
+  .item:after,
+  .item:nth-child(even):after {
+    left: 1px;
+    right: auto;
+  }
+
+  .item .date,
+  .item:nth-child(even) .date {
+    position: static;
+    width: auto;
+    text-align: left;
+    margin-bottom: 12px;
+    white-space: normal;
+  }
+
+  .item .card-t {
+    border-right: 0;
+    border-left: 5px solid #ddd;
+  }
+}
+.cta{background:var(--red);color:#fff;text-align:center;padding:6rem 0;font-size:1.15rem}
+.cta h2{color:#fff}.cta span{color:var(--ink)}
+footer{background:#b7b6b6;color:#fff;}footer h2{color:#fff}
+#top{position:fixed;right:1rem;bottom:1rem;display:none}
+</style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#menu" data-bs-offset="80">
+
+<nav class="navbar navbar-expand-md navbar-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#home">MargretAva</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li><a class="nav-link" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#service">Service</a></li>
+        <li><a class="nav-link" href="#experience">Experience</a></li>
+        <li><a class="nav-link" href="#blog">Blog</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section id="home">
+  <div class="container"><div class="row align-items-center">
+    <div class="col-md-6">
+      <p class="fs-4 fw-bold mb-3">I'm</p>
+      <h1 class="mb-4">Margret Ava Louise</h1>
+      <div class="typed"><span id="typed"></span>|</div>
+      <div class="mt-4"><a class="btn btn-hero me-2" href="mailto:eloragracemiller@gmail.com">Send Me a Message <i class="fas fa-rocket"></i></a><a class="btn btn-hero" href="https://wa.me/13132121274">WhatsApp <i class="fab fa-whatsapp"></i></a></div>
+    </div>
+    <div class="col-md-6 text-center"><img src="assets/img/2nd.jpeg" alt="MargretAvaLouise" class="img-fluid"></div>
+  </div></div>
+</section>
+
+<section id="about" class="p-0">
+  <div class="row g-0">
+    <div class="col-md-6"><img src="assets/img/hero.jpeg" alt="Add assets/img/about.jpg" class="ph w-100 h-100" style="object-fit:cover;min-height:575px"></div>
+    <div class="col-md-6 align-self-center p-5">
+      <p class="label">Learn about me</p>
+      <h2 class="mb-4">25 Years Experience</h2>
+      <p>Margret Ava Louise is a renowned investment advisor and a broker with 12 years of experience, she develop awesome and 
+        succesful digital assets management strategies to ascertain investors achieve their financial objectives.</p>
+      <p>My passion for this industry came from personal experience. In 2010, my partner passed away and I became a 
+        single mom and sole provider. I was overwhelmed and grieving. When I met with our financial advisor,
+         he had empathy and foresight for what lay ahead. We created a plan that changed my way of thinking and
+          I started to thrive. He advocated a better life for me during a hard season. 
+        This experience changed my career to financial services so I could also help others through life-changing events.</p>
+    </div>
+  </div>
+</section>
+
+<section id="service"><div class="container">
+  <div class="text-center mb-5"><p class="label">What I do</p><h2>Awesome Quality Services</h2></div>
+  <div class="row g-4">
+    <div class="col-lg-6 d-flex align-items-center gap-4"><div class="icon"><i class="fas fa-briefcase"></i></div><div><h3>Portfolio management </h3>
+        <p class="mb-0">prioritisation and control of an organisation's programmes and projects,
+         in line with its strategic objectives and capacity.</p></div></div>
+    <div class="col-lg-6 d-flex align-items-center gap-4"><div class="icon"><i class="fas fa-money-check-alt"></i></div><div><h3>Financial advisory</h3>
+             <p class="mb-0">
+                I provides financial advice or guidance to customers based on their financial situation.
+            .</p>
+        </div>
+    </div>
+    <div class="col-lg-6 d-flex align-items-center gap-4"><div class="icon"><i class="fas fa-money-bill-alt"></i></div><div><h3>Investment banking</h3>
+        <p class="mb-0">
+        Raising money for companies, governments, and other entities..
+
+        </p></div></div>
+    <div class="col-lg-6 d-flex align-items-center gap-4"><div class="icon"><i class="fas fa-coins"></i></div><div><h3>Crypto currency</h3>
+        <p class="mb-0">crypto digital currency trading for companies, governments, and other entities.</p>
+    </div></div>
+  </div>
+</div></section>
+
+
+<section id="experience"><div class="container">
+  <div class="text-center mb-5"><p class="label">My resume</p><h2>Working Experience</h2></div>
+  <div class="line">
+
+    <div class="item">
+      <div class="card-t">
+        <h3>Broker</h3>
+        <em>Wilmington, DE</em>
+        <p class="mb-0 mt-2">American Portfolios Financial Services, Inc.</p>
+      </div>
+      <div class="date">2001 - Till Date</div>
+    </div>
+
+    <div class="item">
+      <div class="card-t">
+        <h3>Broker</h3>
+        <em>New York, NY.</em>
+        <p class="mb-0 mt-2">Nathan & Lewis Securities, Inc.</p>
+      </div>
+      <div class="date">1996 - 2001</div>
+    </div>
+
+    <div class="item">
+      <div class="card-t">
+        <h3>Broker</h3>
+        <em>MFI Investments Corp.</em>
+        <p class="mb-0 mt-2">UBS Financial Services, Inc.</p>
+      </div>
+      <div class="date">1989 - 1996</div>
+    </div>
+
+    <div class="item">
+      <div class="card-t">
+        <h3>Broker</h3>
+        <em>Staten Island, NY.</em>
+        <p class="mb-0 mt-2">First Hanover Securities, Inc.</p>
+      </div>
+      <div class="date">1986 - 1989</div>
+    </div>
+
+    <div class="item">
+      <div class="card-t">
+        <h3>Broker</h3>
+        <em>Staten Island, NY.</em>
+        <p class="mb-0 mt-2">Abacus Equity Services, Inc.</p>
+      </div>
+      <div class="date">1986 - 1987</div>
+    </div>
+
+  </div>
+</div></section>
+
+
+<section class="cta"><div class="container" style="max-width:720px">
+  <p class="label" style="color:#404040">Awesome services</p>
+  <h2 class="mb-4">Get <span>100%</span> Satisfaction</h2>
+  <p>I develop awesome and successful digital asset management strategies to ascertain investors achieve their financial objectives <br> <br> <br>
+
+  I became a financial advisor to educate and advocate for families, and to help them maintain a healthy level of financial confidence through 
+  different seasons of life</p>
+</div></section>
+
+<section id="blog">
+  <div class="container">
+    <p class="text-center label">Services we render that make us stand out</p>
+    <h2 class="text-center mb-4">What we do</h2>
+    <div class="row g-4">
+      <div class="col-md-4"><div class="card h-50"><img src="assets/img/project1.jpg" alt="blog" class="ph card-img-top" style="height:240px;object-fit:cover">
+        <div class="card-body"><h3 class="h5"><b>Crypto Investment</b></h3><p>A cryptocurrency is a digital or virtual currency that uses cryptography for security. A cryptocurrency is difficult to counterfeit because of this security feature..</p></div></div></div>
+      <div class="col-md-4"><div class="card h-50"><img src="assets/img/project2.jpg" alt="blog" class="ph card-img-top" style="height:240px;object-fit:cover">
+        <div class="card-body"><h3 class="h5"><b>CDF Trading</b></h3><p>
+Trade contracts for difference (CFDs) and access thousands of products with competitive spreads.</p></div></div></div>
+      <div class="col-md-4"><div class="card h-50"><img src="assets/img/project3.jpg" alt="blog" class="ph card-img-top" style="height:240px;object-fit:cover">
+        <div class="card-body">
+        <h3 class="h5"><b>Mutual Funding</b></h3><p>
+Mutual funds give small or individual investors access to professionally managed portfolios of equities, bonds and other securities. 
+Each shareholder, therefore, participates proportionally in the gains or losses of the fund.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<footer class="text-center py-5">
+  <h2 class="h4">Margret Ava Louise</h2>
+  <p>1000 SAGEMORE DR STE 10102 MARLTON, NJ 08053<br>+13132121274<br>eloragracemiller@gmail.com</p>
+  <small>© <a href="#">Margret Ava Louise</a>, All Rights Reserved.</small>
+</footer>
+
+<a href="#home" id="top" class="btn btn-main" aria-label="Back to top"><i class="fas fa-chevron-up"></i></a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  // Typing effect in the hero
+  const words = ["Crypto", "trading", "Broker", "E-commerce"];
+  let w = 0, c = 0, deleting = false;
+  function type() {
+    const word = words[w];
+    c += deleting ? -1 : 1;
+    document.getElementById("typed").textContent = word.slice(0, c);
+    let delay = deleting ? 50 : 110;
+    if (!deleting && c === word.length) { deleting = true; delay = 1200; }
+    else if (deleting && c === 0) { deleting = false; w = (w + 1) % words.length; }
+    setTimeout(type, delay);
+  }
+  type();
+
+  // Show the back-to-top button after scrolling
+  const top_ = document.getElementById("top");
+  addEventListener("scroll", () => {
+    top_.style.display = scrollY > 400 ? "block" : "none";
+    document.querySelector(".navbar").classList.toggle("solid", scrollY > 60);
+  });
+</script>
+</body>
+</html>
